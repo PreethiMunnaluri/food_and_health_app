@@ -108,7 +108,7 @@ Instead of just counting calories, CraveGuard uses a **Hybrid Intelligence Syste
 - `chore: configure multi-stage dockerfile for cloud run`
 
 **"Describe Updates Made" (For Submission Form):**
-> "We successfully developed CraveGuard, a proactive nutrition AI. The system integrates a React frontend with a Flask backend powered by Google's Gemini API. We built a 'Hybrid Decision Engine' that uses user meal gaps and historical behavior to predict bad dietary choices before they happen, nudging users with smart, real-time alternatives. We also implemented a custom daily Health Score algorithm, Dockerized the application using a multi-stage approach, and prepared it for seamless deployment to Google Cloud Run."
+> "Successfully developed CraveGuard, a proactive nutrition AI. The system integrates a React frontend with a Flask backend powered by Google's Gemini API. We built a 'Hybrid Decision Engine' that uses user meal gaps and historical behavior to predict bad dietary choices before they happen, nudging users with smart, real-time alternatives. We also implemented a custom daily Health Score algorithm, Dockerized the application using a multi-stage approach, and prepared it for seamless deployment to Google Cloud Run."
 
 ---
 *Built with ❤️ for better habits.*
